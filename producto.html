@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURTIDOS · Producto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="catalogo">
+  <header id="cabecera"></header>
+
+  <main class="contenedor">
+    <nav class="migas" aria-label="Ruta" id="migas"></nav>
+
+    <div class="ficha">
+      <div class="ficha-fotos">
+        <div class="principal"><img id="foto" src="" alt=""></div>
+      </div>
+
+      <div class="ficha-datos">
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; flex-wrap: wrap; gap: 8px">
+            <span class="chip" id="chip-categoria"></span>
+            <span class="chip chip-oscuro" id="chip-calidad"></span>
+          </div>
+          <h1 id="nombre"></h1>
+          <span class="texto-suave" id="referencia"></span>
+        </div>
+
+        <div class="ficha-precio">
+          <strong id="precio"></strong>
+          <span class="texto-suave">precio por unidad</span>
+        </div>
+
+        <p id="descripcion" style="margin: 0; line-height: 1.6; color: #44403C"></p>
+
+        <div>
+          <strong>Color:</strong> <span id="color"></span>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px">
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <strong>Cantidad</strong>
+            <div class="contador">
+              <button type="button" id="menos" aria-label="Quitar una unidad">−</button>
+              <span id="cantidad">1</span>
+              <button type="button" id="mas" aria-label="Añadir una unidad">+</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-principal" id="anadir" style="flex: 1 1 220px; min-height: 52px"></button>
+        </div>
+
+        <div class="aviso-ok" id="aviso" hidden>Añadido al carrito. <a href="carrito.html" style="color: inherit">Ver carrito</a></div>
+
+        <dl class="datos-lista">
+          <div><dt>Categoría</dt><dd id="dato-categoria"></dd></div>
+          <div><dt>Calidad</dt><dd id="dato-calidad"></dd></div>
+          <div><dt>País de origen</dt><dd id="dato-pais"></dd></div>
+          <div><dt>Fecha de alta</dt><dd id="dato-fecha"></dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <section class="seccion">
+      <h2 style="font-size: 26px">También te puede gustar</h2>
+      <div class="cuadricula" id="relacionados"></div>
+    </section>
+  </main>
+
+  <footer id="pie"></footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/producto.js"></script>
+</body>
+</html>

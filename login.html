@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURTIDOS · Entrar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="login">
+  <header id="cabecera"></header>
+
+  <main class="contenedor">
+    <div class="acceso">
+      <div class="acceso-imagen">
+        <h2 style="font-size: 32px">Tu cuenta en CURTIDOS</h2>
+        <div class="fotos">
+          <img src="img/bolso-burdeos.png" alt="">
+          <img src="img/cazadora-pelo.png" alt="">
+          <img src="img/cartera.png" alt="">
+        </div>
+        <p style="margin: 0; color: #D6D3D1">Compra, guarda tus datos de envío y consulta tus pedidos y devoluciones.</p>
+      </div>
+
+      <section class="acceso-formulario">
+        <div class="pestanas" role="tablist">
+          <button type="button" role="tab" id="tab-entrar" class="activo">Entrar</button>
+          <button type="button" role="tab" id="tab-registro">Crear cuenta</button>
+        </div>
+
+        <!-- Entrar -->
+        <form id="form-entrar" novalidate style="display: flex; flex-direction: column; gap: 16px">
+          <h1 style="font-size: 28px">Bienvenido de nuevo</h1>
+          <div class="campo"><label for="l-correo">Correo</label><input id="l-correo" type="email" placeholder="tu@correo.com" required><span class="error"></span></div>
+          <div class="campo"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" required><span class="error"></span></div>
+          <p class="texto-suave" style="margin: 0; font-size: 13px">Demo: prueba con <strong>laura@ejemplo.com</strong> (cliente) o <strong>admin@ejemplo.com</strong> (admin) y cualquier contraseña.</p>
+          <button type="submit" class="btn btn-principal">Entrar</button>
+        </form>
+
+        <!-- Crear cuenta: campos de la tabla Usuario -->
+        <form id="form-registro" novalidate hidden style="display: flex; flex-direction: column; gap: 16px">
+          <h1 style="font-size: 28px">Crear cuenta</h1>
+          <div class="form-cuadricula">
+            <div class="campo ocupa-2"><label for="r-nombre">Nombre</label><input id="r-nombre" required><span class="error"></span></div>
+            <div class="campo"><label for="r-correo">Correo</label><input id="r-correo" type="email" required><span class="error"></span></div>
+            <div class="campo"><label for="r-tel">Teléfono</label><input id="r-tel" type="tel"><span class="error"></span></div>
+            <div class="campo ocupa-2"><label for="r-direccion">Dirección</label><input id="r-direccion"><span class="error"></span></div>
+            <div class="campo"><label for="r-pais">País</label>
+              <select id="r-pais"><option>España</option><option>Portugal</option><option>Francia</option><option>Italia</option></select>
+            </div>
+            <div class="campo"><label for="r-nacimiento">Fecha de nacimiento</label><input id="r-nacimiento" type="date"><span class="error"></span></div>
+            <div class="campo ocupa-2"><label for="r-desc">Descripción (opcional)</label><input id="r-desc" placeholder="Ej.: taller de marroquinería"><span class="error"></span></div>
+            <div class="campo ocupa-2"><label for="r-pass">Contraseña</label><input id="r-pass" type="password" minlength="6" required><span class="error"></span></div>
+          </div>
+          <label class="casilla"><input type="checkbox" id="r-acepto"> Acepto el aviso legal y la política de privacidad</label>
+          <span class="error" id="error-acepto" style="color: var(--error); font-size: 13px"></span>
+          <button type="submit" class="btn btn-principal">Crear cuenta</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer id="pie"></footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

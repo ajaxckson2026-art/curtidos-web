@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURTIDOS · Contacto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="contacto">
+  <header id="cabecera"></header>
+
+  <main>
+    <section class="banda">
+      <div class="contenedor">
+        <div>
+          <span class="sobre-titulo">Contacto</span>
+          <h1>Hablemos de tu próximo pedido</h1>
+          <p>Pide un presupuesto o información sobre un producto. Te respondemos por correo.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor dos-columnas">
+      <section class="columna-principal caja">
+        <form id="form-contacto" novalidate style="display: flex; flex-direction: column; gap: 16px">
+          <h2 style="font-size: 22px">Envíanos un mensaje</h2>
+          <div class="form-cuadricula">
+            <div class="campo"><label for="c-nombre">Nombre</label><input id="c-nombre" required><span class="error"></span></div>
+            <div class="campo"><label for="c-correo">Correo</label><input id="c-correo" type="email" required><span class="error"></span></div>
+            <div class="campo ocupa-2"><label for="c-asunto">Asunto</label>
+              <select id="c-asunto">
+                <option>Pedir presupuesto</option><option>Estado de un pedido</option>
+                <option>Devoluciones</option><option>Otro</option>
+              </select>
+            </div>
+            <div class="campo ocupa-2"><label for="c-mensaje">Mensaje</label><textarea id="c-mensaje" rows="6" placeholder="Producto, color, cantidad aproximada…" required></textarea><span class="error"></span></div>
+          </div>
+          <label class="casilla"><input type="checkbox" id="c-acepto"> Acepto la política de privacidad</label>
+          <span id="c-error-acepto" style="color: var(--error); font-size: 13px"></span>
+          <button type="submit" class="btn btn-principal" style="align-self: flex-start">Enviar mensaje</button>
+        </form>
+
+        <div id="mensaje-enviado" hidden>
+          <h2 style="font-size: 24px">Mensaje enviado</h2>
+          <p>Gracias por escribirnos. Te responderemos lo antes posible.</p>
+          <button type="button" class="btn btn-secundario" id="otro-mensaje">Enviar otro mensaje</button>
+        </div>
+      </section>
+
+      <aside class="columna-lateral">
+        <div class="caja" style="display: flex; flex-direction: column; gap: 14px">
+          <h2 style="font-size: 19px">Datos de contacto</h2>
+          <div><strong>Dirección</strong><br><span class="texto-suave">[Calle, número, ciudad]</span></div>
+          <div><strong>Teléfono</strong><br><span class="texto-suave">[Teléfono]</span></div>
+          <div><strong>Correo</strong><br><span class="texto-suave">[Correo de contacto]</span></div>
+          <div><strong>Horario</strong><br><span class="texto-suave">[Días y horas de atención]</span></div>
+        </div>
+        <div class="caja texto-suave" style="height: 220px; display: flex; align-items: center; justify-content: center; background: #DCD7D0; font-weight: 600">[Mapa de ubicación]</div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="pie"></footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

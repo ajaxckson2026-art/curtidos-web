@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURTIDOS · Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="inicio">
+  <header id="cabecera"></header>
+
+  <main>
+    <!-- Portada -->
+    <section class="portada">
+      <div class="contenedor">
+        <div class="portada-texto">
+          <span class="etiqueta">Curtiduría · venta de pieles</span>
+          <h1>Pieles curtidas listas para tu taller</h1>
+          <p>Cazadoras, bolsos, carteras y cinturones de piel. Elige color y calidad, y recíbelos en casa.</p>
+
+          <form class="buscador" action="catalogo.html" method="get" role="search">
+            <span class="texto-suave" aria-hidden="true" id="icono-lupa"></span>
+            <label for="buscar-inicio" class="oculto-visual">Buscar productos</label>
+            <input id="buscar-inicio" name="q" type="search" placeholder="Buscar cazadoras, bolsos, carteras…">
+            <button class="btn btn-oscuro" type="submit" id="boton-buscar">Buscar</button>
+          </form>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 12px">
+            <a href="catalogo.html" class="btn btn-acento">Ver catálogo</a>
+            <a href="contacto.html" class="btn btn-secundario">Pedir presupuesto</a>
+          </div>
+
+          <div class="accesos" id="accesos-categorias"></div>
+        </div>
+
+        <div class="collage" id="collage"></div>
+      </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="contenedor seccion">
+      <div class="seccion-cabecera">
+        <h2>Compra por categoría</h2>
+        <a href="catalogo.html">Ver todo el catálogo</a>
+      </div>
+      <div class="cuadricula" id="lista-categorias"></div>
+    </section>
+
+    <!-- Destacados -->
+    <section class="contenedor seccion">
+      <h2>Destacados</h2>
+      <div class="cuadricula" id="lista-destacados"></div>
+    </section>
+
+    <!-- Ventajas -->
+    <section class="ventajas">
+      <div class="contenedor">
+        <div>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#8A3F12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 3 6 6 6 10a6 6 0 0 1-12 0c0-4 2-7 6-10z"></path><path d="M12 9v10"></path></svg>
+          <h3>Curtido vegetal y al cromo</h3>
+          <p>Cada ficha indica el origen de la piel para que elijas según el uso.</p>
+        </div>
+        <div>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#8A3F12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"></path></svg>
+          <h3>Clasificadas por calidad</h3>
+          <p>Primera, segunda y tercera selección, con el país de origen de cada artículo.</p>
+        </div>
+        <div>
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#8A3F12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="18" r="1.8"></circle><circle cx="17" cy="18" r="1.8"></circle></svg>
+          <h3>Pedidos y devoluciones</h3>
+          <p>Sigue tus pedidos con fecha de entrega y solicita devoluciones desde tu cuenta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamada a crear cuenta -->
+    <section class="contenedor">
+      <div class="llamada">
+        <div>
+          <h2>¿Tienes un taller o una empresa?</h2>
+          <p>Crea tu cuenta para comprar, guardar tus datos y ver el historial de pedidos.</p>
+        </div>
+        <a href="login.html?modo=registro" class="btn">Crear cuenta</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="pie"></footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>
